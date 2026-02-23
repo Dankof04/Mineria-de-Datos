@@ -1,1 +1,1 @@
-# Miner-a-de-Datos
+# Minería-de-Datos
